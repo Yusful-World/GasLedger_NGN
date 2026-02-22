@@ -1,0 +1,6 @@
+@GasLedger_NGN_HostAddress = http://localhost:5274
+
+GET {{GasLedger_NGN_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
